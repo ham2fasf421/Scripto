@@ -1,0 +1,59 @@
+{
+  "global": {
+    "siteName": "Scripto Tech Solutions",
+    "defaultDescription": "Professional solutions for developing and designing websites for modern businesses",
+    "defaultImage": "/og-image.jpg"
+  },
+  "pages": {
+    "home": {
+      "title": "Building Digital Solutions",
+      "description": "We create innovative software solutions for modern businesses. Web development, mobile apps, and UI/UX design services.",
+      "image": "/images/home-og.jpg"
+    },
+    "projects": {
+      "title": "Our Latest Projects",
+      "description": "Explore our portfolio of successful projects and innovative solutions. Web development, mobile apps, and digital transformation projects.",
+      "image": "/images/projects-og.jpg"
+    },
+    "templates": {
+      "title": "Premium Website Templates",
+      "description": "Choose from our collection of modern, responsive, and feature-rich website templates. Ready-made solutions for your business.",
+      "image": "/images/templates-og.jpg"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Get in touch with Scripto Tech Solutions for your next digital project. We’re here to help turn your ideas into reality.",
+      "image": "/images/contact-og.jpg"
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Learn about Scripto Tech Solutions – a team of passionate developers and designers creating innovative digital solutions.",
+      "image": "/images/about-og.jpg"
+    },
+    "offers": {
+      "title": "Special Offers",
+      "description": "Discover the latest offers and services we provide at competitive prices.",
+      "image": "/images/offers-og.jpg"
+    },
+    "services": {
+      "title": "Our Services",
+      "description": "Explore our diverse range of services that meet your digital business needs.",
+      "image": "/images/services-og.jpg"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to the most common questions about our services and products.",
+      "image": "/images/faq-og.jpg"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Learn how we protect your data and privacy when using our services.",
+      "image": "/images/privacy-og.jpg"
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "description": "Read the terms and conditions for using Scripto’s services.",
+      "image": "/images/terms-og.jpg"
+    }
+  }
+}

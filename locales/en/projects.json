@@ -1,0 +1,132 @@
+{
+  "projects": {
+    "title": "Projects",
+    "description": "Discover our successful projects and innovative solutions",
+    "projectsPageDescription": "Explore our portfolio of web and mobile applications. Filter by category or type to find the projects that interest you.",
+    "backToProjects": "Back to Projects",
+    "projectNotFound": "Project not found",
+    "viewAll": "View All Projects",
+    "viewDemo": "View Demo",
+    "category": "Category",
+    "type": "Type",
+    "year": "Year",
+    "client": "Client",
+    "technologies": "Technologies Used",
+    "features": "Key Features",
+    "duration": "Duration",
+    "teamSize": "Team Size",
+    "status": "Status",
+    "viewLive": "View Live",
+    "viewCode": "View Code",
+    "liveDemo": "Live Demo",
+    "techStack": "Tech Stack",
+    "viewDetails": "View Details",
+    "activeFilters": "Active Filters",
+    "clearAllFilters": "Clear All Filters",
+    "devicePreviews": "Device Previews",
+    "projectOverview": "Project Overview",
+    "keyFeatures": "Key Features",
+    "quickLinks": "Quick Links",
+    "projectPreview": "Project Preview",
+    "purposeText": "This project was built with the purpose of",
+    "goalText": "The main goal is to provide",
+    "audienceText": "It is intended for",
+    "defaultPurpose": "This project was built as a personal challenge to enhance my skills.",
+    "defaultGoal": "The main goal is to provide a clean and responsive user experience.",
+    "defaultAudience": "It is intended for personal use and portfolio presentation.",
+    "ctaText":"Let's discuss your project requirements and create something amazing together",
+    "ctaTitle": "Ready to Start Your Project?",
+
+    "ctaButton": "Contact Us",
+
+ "realEstate": {
+    "title": "Smart Real Estate Platform",
+    "description": "A modern SaaS real estate solution with advanced search, filtering, and multilingual support.",
+    "overview": "We developed a modern real estate platform for agencies and property owners using Next.js (frontend) and NestJS (backend) with PostgreSQL for data management. The platform features smart property search, Cloudinary image hosting, and multilingual support to reach a global audience.",
+    "features": [
+      "Dynamic property listings",
+      "Advanced filters (location, price, type)",
+      "Cloudinary image management",
+      "Multilingual support",
+      "Responsive design with dark mode"
+    ],
+    "status": "In Progress",
+    "audience": "Real estate agencies and property owners",
+    "goal": "Enable users to easily manage and market their properties online.",
+    "purpose": "Showcase full capabilities in building scalable SaaS solutions."
+  },
+  "ecommercePlatform": {
+    "title": "Comprehensive E-Commerce Platform",
+    "description": "A cross-platform e-commerce application with secure payment integration and an advanced admin dashboard.",
+    "overview": "This is a complete e-commerce solution including both web and mobile apps, built with Next.js, NestJS, Prisma, and React Native. It supports user authentication, product management, shopping cart, Stripe payments, and an admin dashboard. The platform is multilingual and fully responsive.",
+    "features": [
+      "Product catalog with advanced filters",
+      "Shopping cart & Stripe payment integration",
+      "User authentication and accounts",
+      "Advanced admin dashboard",
+      "React Native mobile application",
+      "Multilingual support and dark mode"
+    ],
+    "status": "In Progress",
+    "audience": "SMEs and entrepreneurs",
+    "goal": "Deliver a flexible and scalable e-commerce solution tailored for different business needs.",
+    "purpose": "Highlight expertise in building professional sales platforms across web and mobile."
+  },
+  "caros": {
+    "title": "Caros – Car Rental & Sales Platform",
+    "description": "A modern digital solution for booking and purchasing luxury and economy cars online with ease and security.",
+    "overview": "Caros is an advanced digital platform for renting and selling cars, featuring an online booking system. It is designed for individuals and businesses with access to both luxury and economy cars. The platform supports multiple languages and delivers a responsive experience across all devices.",
+    "features": [
+      "Book or buy cars online",
+      "Wide selection of luxury & economy cars",
+      "24/7 customer support",
+      "Mobile-responsive design",
+      "Bilingual support (Arabic/English)",
+      "Fast and secure booking process"
+    ],
+    "audience": "Individuals and businesses seeking reliable car rental or sales services",
+    "goal": "Simplify car rental and purchase processes through a trusted digital platform.",
+    "purpose": "Provide a complete digital solution for high-quality car rental and sales with a modern booking experience.",
+    "status": "In Progress"
+  },
+    
+   
+    
+
+    "categories": {
+      "all": "All",
+      "web": "Web",
+      "mobile": "Mobile"
+    },
+    "types": {
+      "all": "All",
+      "landing": "Landing Page",
+      "marketplace": "Marketplace",
+      "ecommerce": "E-commerce",
+      "dashboard": "Dashboard",
+      "ios & android": "iOS & Android App",
+      "blog": "Blog",
+      "sass": "SASS",
+      "real-estate": "Real-Estate"
+    },
+    "noPreviewAvailable": "No {device} preview available.",
+    "videoLoadError": "Failed to load video preview.",
+    "loadingVideo": "Loading video...",
+    "noFeaturesAvailable": "No features available for this project.",
+    "noTechnologiesAvailable": "No technologies listed for this project.",
+    "relatedProjects": "Related Projects",
+    "relatedSub": "Explore our other Projects",
+    "viewAllProjects": "View All Projects",
+    "viewProject": "View Project",
+    "shareProject": "Share Project",
+    "share": "Share",
+    "shareOnTwitter": "Share on Twitter",
+    "shareOnLinkedIn": "Share on LinkedIn",
+    "shareOnFacebook": "Share on Facebook",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "linkCopied": "Link copied to clipboard!",
+    "copyFailed": "Failed to copy link",
+    "imageLoadError": "Failed to load {device} image."
+  }
+}

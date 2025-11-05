@@ -1,0 +1,130 @@
+{
+  "about": {
+    "heroTitle": "About Scripto",
+    "heroTagline": "Innovation starts here, the future is crafted by Scripto.",
+    
+    "title": "Who We Are",
+    "subtitle": "A team that combines creativity and technical expertise",
+    "titleRight": "What is Scripto?",
+    "descriptionTitle": "Creating Digital Excellence",
+    "description": "Based in Damascus, **Scripto** is a team of skilled designers and developers providing comprehensive digital solutions for businesses, entrepreneurs, and investors.\n\nWe specialize in designing and developing websites, applications, and custom software solutions with a strong focus on quality and user experience.\nWe also integrate **Artificial Intelligence and Machine Learning** technologies to deliver smarter, more effective solutions that enhance performance and open new horizons.\n\n**Currently**, we work on local and international projects that reflect our growing technical capabilities and expertise, aiming to build a portfolio that embodies our vision.\n\nOur goal is to become a leading software development company in Syria and the region, contributing effectively to the digital ecosystem with **innovative and sustainable solutions**.\n\n**We create beyond expectations… and innovate without limits.**",
+    
+    "visionTitle": "Our Vision",
+    "visionContent": "We aim to be a pioneer in building digital infrastructure in Syria and the Arab world, through **modern and intelligent digital solutions** supported by Artificial Intelligence and cutting-edge technologies that contribute to the advancement of communities and businesses.",
+    
+    "missionTitle": "Our Mission",
+    "missionContent": "We are committed to delivering high-quality software centered on client needs, driven by innovation, and aimed at creating real and sustainable value.\nWe stay up-to-date with the latest technologies to provide our clients with continuous competitive advantage, offering intelligent solutions that enhance performance and efficiency.",
+    
+    "techStackTitle": "Our Tech Stack",
+    
+    "stats": {
+      "title": "Our Impact in Numbers",
+      "subtitle": "Achieving exceptional results through innovation and dedication",
+      "clients": "Happy Clients",
+      "clientsDesc": "Success partners across diverse sectors",
+      "projects": "Completed Projects",
+      "projectsDesc": "Achievements we are proud of",
+      "experience": "Years of Experience",
+      "experienceDesc": "A continuous journey of development",
+      "successRate": "Success Rate",
+      "successRateDesc": "High project completion efficiency"
+    },
+    
+    "values": {
+      "title": "Our Values",
+      "subtitle": "The principles that guide everything we do",
+      "quality": {
+        "title": "Quality",
+        "description": "We uphold the highest standards in design and development to ensure performance, stability, and excellence."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "We transform ideas into smart, creative digital solutions that combine intelligence with impact."
+      },
+      "professionalism": {
+        "title": "Professionalism",
+        "description": "We follow a structured, transparent approach to deliver exceptional and sustainable results."
+      },
+      "trust": {
+        "title": "Trust",
+        "description": "We build long-term partnerships based on transparency, reliability, and mutual respect."
+      },
+      "continuousImprovement": {
+        "title": "Continuous Improvement",
+        "description": "We stay ahead by adopting the latest technologies and trends to deliver modern, future-ready solutions."
+      }
+    },
+
+    
+    "techStack": {
+      "badge": "Technical Expertise",
+      "title": "Our Tech Stack",
+      "subtitle": "We leverage the latest technologies to build scalable, high-performance, and user-friendly applications. Our expertise spans the entire development stack.",
+      "stats": {
+        "technologies": "Technologies",
+        "categories": "Categories",
+        "qualityFocus": "Quality Focus",
+        "support": "Continuous Support"
+      },
+      "categories": {
+        "frontendDesc": "Modern web interfaces with seamless experiences",
+        "backendDesc": "Robust backend structures for efficient data and system management",
+        "mobileDesc": "Flexible, multi-platform mobile applications",
+        "designDesc": "Engaging and intuitive user experiences",
+        "devopsDesc": "Cloud infrastructure and advanced automation",
+        "integrationsDesc": "Integration with various services and tools",
+        "testingDesc": "Thorough testing and quality assurance",
+        "securityDesc": "Best practices in security and protection",
+        "aiDesc": "AI and Machine Learning-powered solutions to enhance performance and decision-making"
+      }
+    },
+    
+    "ctaTitle": "Have a project idea?",
+    "ctaText": "Let us help you turn it into a successful digital product.",
+    "ctaButton": "Contact Us",
+    "viewOurWork": "View Our Projects",
+    
+    "descriptionBadge": "About Scripto",
+    "features": {
+      "quality": {
+        "title": "Guaranteed Quality",
+        "subtitle": "High standards"
+      },
+      "delivery": {
+        "title": "Fast Delivery",
+        "subtitle": "Efficient and timely execution"
+      },
+      "team": {
+        "title": "Expert Team",
+        "subtitle": "Diverse and skilled professionals"
+      },
+      "security": {
+        "title": "Reliable & Secure",
+        "subtitle": "Solutions built on trust"
+      },
+      "ai": {
+        "title": "Advanced AI",
+        "subtitle": "Smart solutions powered by Machine Learning"
+      }
+    },
+    
+    "visualElements": {
+      "quality": {
+        "title": "Quality",
+        "description": "True distinction built on precision and craftsmanship."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "Smart solutions powered by bold and creative thinking."
+      },
+      "professionalism": {
+        "title": "Professionalism",
+        "description": "A disciplined work approach that reflects trust and expertise."
+      },
+      "trust": {
+        "title": "Trust",
+        "description": "Consistent commitment and transparency in every interaction."
+      }
+    }
+  }
+}

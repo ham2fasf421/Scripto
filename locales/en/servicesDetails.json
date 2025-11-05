@@ -1,0 +1,742 @@
+{
+  "servicesDetails": {
+    "labels": {
+      "overview": "Overview",
+      "about": "About this Service",
+      "whoFor": "Who is this for?",
+      "details": "Service Details",
+      "benefits": "Why Choose this Service?",
+      "features": "What We Offer",
+      "keyFeatures": "Key Features",
+      "keyNumbers": "Key Numbers",
+      "useCases": "Use Cases",
+      "faq": "FAQ",
+      "nextSteps": "Next Steps (How it Works)",
+      "cta": "Call to Action",
+      "relatedServices": "Related Services"
+    },
+    "services": {
+      "software-development": {
+        "overview": "We design and develop modern websites and web applications that combine beauty, performance, and security. We turn your idea into a powerful digital product that drives growth using the latest technologies and clean engineering practices.",
+        "description": "We provide comprehensive web development solutions including corporate websites, e-commerce platforms, enterprise systems, and SaaS platforms. We focus on building custom digital products tailored to your business goals, ensuring smooth user experience and stable performance across all devices. From analysis to launch and ongoing support, we act as a trusted tech partner enabling full digital transformation.",
+        "whoFor": [
+          "Startups launching digital products or SaaS apps",
+          "Organizations seeking to digitize their operations",
+          "Retailers and brands looking to sell online",
+          "Entities requiring custom solutions for data or customer management"
+        ],
+        "benefits": [
+          "Custom development tailored to your business needs, not templates",
+          "Scalable and growth-ready technical architecture",
+          "High performance with advanced user experience",
+          "Enterprise-level security and reliability",
+          "Ongoing support and quality assurance post-launch"
+        ],
+        "features": [
+          {
+            "title": "Corporate & Enterprise Websites",
+            "description": "Professional websites reflecting your brand identity and showcasing services effectively."
+          },
+          {
+            "title": "E-commerce Stores",
+            "description": "Fully integrated stores with payment and shipping systems, easy to manage and scalable."
+          },
+          {
+            "title": "Advanced Web Applications",
+            "description": "Internal systems, dashboards, and flexible high-performance SaaS platforms."
+          },
+          {
+            "title": "APIs",
+            "description": "Secure and seamless integration between internal and external systems."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "40%", "label": "Faster time-to-market compared to traditional development" },
+          { "value": "99.9%", "label": "Stable uptime for deployed applications" },
+          { "value": "95%", "label": "Clients observed cost reduction post-launch" }
+        ],
+        "useCases": [
+          "Retailers building custom e-commerce stores",
+          "Startups launching SaaS products",
+          "Organizations developing internal operational systems",
+          "Brands providing advanced digital experiences for customers"
+        ],
+        "faq": [
+          {
+            "question": "Can you build a full e-commerce store?",
+            "answer": "Yes, we deliver complete e-commerce solutions including design, development, and integration with payment and shipping systems."
+          },
+          {
+            "question": "Do you work with existing code?",
+            "answer": "Yes, we can review, improve, or rebuild your existing apps to meet modern standards."
+          },
+          {
+            "question": "What technologies do you use?",
+            "answer": "We leverage frameworks like React, Next.js, Node.js, and Laravel to deliver high performance and advanced user experiences."
+          }
+        ],
+        "nextSteps": [
+          "Analysis & Planning – Understand requirements and define scope",
+          "Design & UX – Build modern interfaces and effective user experience",
+          "Development – Flexible implementation using the latest frameworks and methodologies",
+          "Testing & Launch – Ensure performance and security before release",
+          "Continuous Support – Maintenance and development to ensure long-term success"
+        ],
+        "cta": "🚀 Turn your idea into a professional website or application. Contact us to start your project today."
+      },
+      "mobile-development": {
+        "overview": "We design and build mobile apps that combine beauty and functionality — apps users love that achieve your business goals. We provide smart solutions that run smoothly on iOS and Android, with a strong focus on user experience and performance to keep your customers engaged at all times.",
+        "description": "In a mobile-first world, your app is the face of your brand. We transform your idea into an elegant, user-friendly app that attracts users and boosts engagement and sales. Whether it’s an e-commerce store, a service platform, or a SaaS app, we offer end-to-end development from design to launch and continuous support.",
+        "whoFor": [
+          "E-commerce stores seeking a custom app to boost sales",
+          "Startups building their first app for their audience",
+          "Brands aiming to enhance customer engagement via mobile",
+          "Service platforms offering interactive and easy-to-use experiences"
+        ],
+        "benefits": [
+          "User-centered design for a seamless experience",
+          "Fast and smooth performance across all devices",
+          "Modern interfaces aligned with your brand identity",
+          "Advanced technologies for stable and future-proof apps",
+          "Continuous post-launch support to improve performance"
+        ],
+        "features": [
+          {
+            "title": "Native Apps",
+            "description": "Using Swift and Kotlin for optimal performance and rich experiences."
+          },
+          {
+            "title": "Cross-Platform Apps",
+            "description": "Built with Flutter or React Native to reduce costs and speed time-to-market."
+          },
+          {
+            "title": "System Integration & APIs",
+            "description": "Connect apps to payment gateways, store systems, and cloud services."
+          },
+          {
+            "title": "UX/UI Design",
+            "description": "Stunning, smooth interfaces that keep users engaged with your app."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "+60%", "label": "Increase in user engagement post-launch" },
+          { "value": "4.8⭐", "label": "Average app rating in app stores" },
+          { "value": "100K+", "label": "Total downloads across various sectors" }
+        ],
+        "useCases": [
+          "E-commerce app offering fast and immersive shopping experiences",
+          "Delivery or booking app providing seamless service",
+          "SaaS platform accessible anytime, anywhere",
+          "Interactive brand app enhancing loyalty and engagement"
+        ],
+        "faq": [
+          {
+            "question": "Do you develop for both iOS and Android?",
+            "answer": "Yes, we offer native and cross-platform development to ensure full compatibility across devices."
+          },
+          {
+            "question": "Can you publish the app on App Store and Google Play?",
+            "answer": "Absolutely, we handle full preparation and publishing on official stores."
+          },
+          {
+            "question": "Do you assist in UI/UX design?",
+            "answer": "Yes, our specialized team delivers modern and user-friendly interfaces."
+          }
+        ],
+        "nextSteps": [
+          "Idea Analysis – Understand project goals and target audience",
+          "UX Design – Create intuitive and attractive interfaces",
+          "Development – Build a complete app with the latest technologies",
+          "Testing & Launch – Ensure optimal performance before release",
+          "Continuous Support – Provide updates and improvements post-launch"
+        ],
+        "cta": "📲 Start your digital journey today. Let us design an app that represents your brand and offers unforgettable experiences."
+      },
+      "ai-services": {
+        "overview": "We provide simple, integrated AI solutions to enhance user experience and engagement on your website or app, including chatbots, smart recommendations, and basic data analytics.",
+        "description": "With these services, your website or app can automatically respond to user queries via chatbots, offer personalized product or content recommendations, and generate simple reports and analytics to understand customer behavior and improve performance. These tools are easy to integrate and effective in enhancing user experience and increasing the value of your digital business.",
+        "whoFor": [
+          "Small and medium e-commerce stores",
+          "Websites and apps looking to enhance user engagement and intelligent support",
+          "Companies needing simple reports and analytics to understand customer behavior"
+        ],
+        "benefits": [
+          "24/7 customer support through chatbots",
+          "Increased sales and engagement via smart recommendations",
+          "Quick insights from data analytics without complexity",
+          "Easy integration with existing websites and apps"
+        ],
+        "features": [
+          {
+            "title": "Chatbots",
+            "description": "Respond to customer queries, provide self-service support, and schedule appointments automatically."
+          },
+          {
+            "title": "Smart Recommendations",
+            "description": "Suggest products or content based on user behavior and interests."
+          },
+          {
+            "title": "Basic Data Analytics",
+            "description": "Generate reports on user activity, sales, or customer engagement."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "24/7", "label": "Automated customer support via chatbots" },
+          { "value": "+20%", "label": "Expected increase in sales from smart recommendations" },
+          { "value": "3x", "label": "Faster data analysis compared to traditional reports" }
+        ],
+        "useCases": [
+          "E-commerce store offering product recommendations based on past purchases",
+          "Service website providing instant support via integrated chatbots",
+          "App generating weekly sales reports and visitor analytics"
+        ],
+        "faq": [
+          {
+            "question": "Can a chatbot be integrated with any website or app?",
+            "answer": "Yes, it can be easily integrated with existing websites and applications."
+          },
+          {
+            "question": "Can recommendations be personalized for each user?",
+            "answer": "Absolutely, recommendations are based on user behavior and interests."
+          },
+          {
+            "question": "Can automated reports and analytics be generated?",
+            "answer": "Yes, the service generates simple reports to help understand your site's or app's performance."
+          }
+        ],
+        "nextSteps": [
+          "Analyze your needs to identify the best solution",
+          "Plan and design chatbots, recommendations, and analytics tools",
+          "Integrate and implement seamlessly into your website or app",
+          "Monitor and continuously improve tool performance"
+        ],
+        "cta": "🤖 Make your website or app smarter today! Start with lightweight, integrated AI solutions."
+      },
+      "modernization": {
+  "overview": "We help you shape your digital future by modernizing your systems, refreshing user experiences, and integrating the latest technologies into your business. Whether you have an outdated website, app, or system that needs rebuilding, we transform it into a modern, fast, and secure solution — ready to compete in today's digital market.",
+  "description": "Digital transformation doesn’t mean starting from scratch — it’s about smartly renewing what you already have. We redesign user interfaces to be modern and responsive, update backend architecture for efficiency, and enhance performance, security, and integration with cutting-edge technologies. Our goal is to make your product contemporary in form and function without losing its identity, data, or customer base.",
+  "whoFor": [
+    "Organizations using outdated systems or websites seeking full modernization",
+    "E-commerce stores aiming to improve user experience and performance",
+    "Companies looking to leverage AI or cloud technologies",
+    "Brands aiming for a modern digital relaunch"
+  ],
+  "benefits": [
+    "Update systems without losing data or interrupting operations",
+    "Modern, responsive user experiences that boost customer loyalty",
+    "Adoption of modern frameworks and technologies for stable, secure solutions",
+    "Reduce maintenance costs by up to 45%",
+    "Continuous support after updates to ensure optimal performance"
+  ],
+  "features": [
+    {
+      "title": "Legacy System Modernization",
+      "description": "Rebuild code and architecture using modern frameworks like Node.js, Next.js, and NestJS for enhanced performance and security."
+    },
+    {
+      "title": "UX/UI Redesign",
+      "description": "Revamp interfaces to be clear, smooth, and visually appealing for customers."
+    },
+    {
+      "title": "Digital Enablement",
+      "description": "Integrate AI, automation, and cloud solutions to boost efficiency and enable smart decision-making."
+    },
+    {
+      "title": "Performance & Security Optimization",
+      "description": "Improve loading speed, protection, and compatibility across devices and browsers."
+    }
+  ],
+  "keyNumbers": [
+    { "value": "+80%", "label": "Increase in performance speed post-update" },
+    { "value": "45%", "label": "Reduction in annual maintenance costs" },
+    { "value": "99.9%", "label": "System stability after modernization with smart monitoring" }
+  ],
+  "useCases": [
+    "Old company website transformed into a modern Next.js platform",
+    "Internal sales system rebuilt for web and mobile access",
+    "E-commerce store updated with new design, improved performance, and payment integration",
+    "Service app enhanced significantly via backend modernization"
+  ],
+  "faq": [
+    {
+      "question": "Can the system be updated without a full rebuild?",
+      "answer": "Yes, we evaluate your system and choose the best approach: partial update or complete rebuild based on needs."
+    },
+    {
+      "question": "Does the update include UI/UX improvements?",
+      "answer": "Absolutely, updating the user experience and interface is a core part of digital modernization."
+    },
+    {
+      "question": "Do you migrate systems to the cloud?",
+      "answer": "Yes, we provide secure cloud migration solutions to enhance performance and enable future scalability."
+    }
+  ],
+  "nextSteps": [
+    "Analyze and evaluate current systems to identify weaknesses",
+    "Plan update phases and create a technical roadmap",
+    "Update or rebuild backend architecture and interfaces",
+    "Test and deploy with performance monitoring",
+    "Provide continuous support and optimization post-launch"
+  ],
+  "cta": "💡 Start your modernization journey now — transform your legacy systems into a smart, modern platform that drives business growth."
+      },
+      "seo": {
+        "overview": "We help improve your website's search engine visibility and reach your target audience with comprehensive SEO strategies focused on quality, performance, and measurable results.",
+        "description": "Search Engine Optimization (SEO) is more than keywords — it’s a holistic strategy to increase traffic and convert visitors into customers. We provide in-depth site analysis, technical and content optimization, and align your site with best practices to achieve higher search rankings and enhance digital growth opportunities.",
+        "whoFor": [
+          "Small and medium businesses aiming to boost digital presence",
+          "E-commerce stores seeking more organic customers",
+          "Content websites or blogs aiming to increase traffic and conversions",
+          "Large companies needing ongoing SEO strategies to maintain market position"
+        ],
+        "benefits": [
+          "Increase search visibility and attract targeted visitors",
+          "Enhance user experience and site speed, boosting engagement",
+          "Comprehensive competitor analysis to identify growth opportunities",
+          "Ongoing strategies adapting to search engine updates",
+          "Improve conversion rates and ROI from your website"
+        ],
+        "features": [
+          {
+            "title": "Comprehensive SEO Analysis",
+            "description": "Evaluate your site’s technical setup, content, and backlinks to identify strengths and weaknesses."
+          },
+          {
+            "title": "Content & Keyword Optimization",
+            "description": "Create search-friendly, engaging content while selecting the most effective keywords."
+          },
+          {
+            "title": "Technical Performance Optimization",
+            "description": "Improve site speed, device compatibility, and technical structure for optimal user experience."
+          },
+          {
+            "title": "Link Building",
+            "description": "Implement reliable backlink strategies to enhance search engine trust."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "+70%", "label": "Average increase in organic traffic after 3 months" },
+          { "value": "1-3", "label": "Months to see initial results in search rankings" },
+          { "value": "90%", "label": "Improvement in user experience and site speed after technical optimizations" }
+        ],
+        "useCases": [
+          "E-commerce store wanting more organic customers",
+          "Content blog aiming to reach a wider audience and increase views",
+          "Service company improving local and international search rankings",
+          "Organization requiring ongoing SEO monitoring and updates"
+        ],
+        "faq": [
+          {
+            "question": "How long until SEO results appear?",
+            "answer": "Initial results typically appear within 1–3 months, with continuous improvement from regular strategy implementation."
+          },
+          {
+            "question": "Do you provide both on-page and off-page SEO?",
+            "answer": "Yes, we cover all aspects: content optimization, technical setup, user experience, and link building."
+          },
+          {
+            "question": "Can you work with any type of website?",
+            "answer": "Absolutely — whether new or existing, e-commerce or content site, we provide tailored SEO solutions."
+          }
+        ],
+        "nextSteps": [
+          "Conduct a full site analysis and performance assessment",
+          "Identify keywords and define the right strategies",
+          "Optimize content, technical setup, and backlinks",
+          "Monitor results and continuously improve performance for sustainable growth"
+        ],
+        "cta": "📈 Boost your website to the top of search results! Contact us to start a tailored SEO strategy that grows your digital presence."
+      },
+      "tech-support": {
+        "overview": "Provide your users with a seamless and convenient experience through direct, efficient support to resolve any issues they encounter on your website or app.",
+        "description": "Direct customer support ensures any issue faced by the end user is resolved quickly and effectively. We provide a dedicated support team to handle inquiries and problems, whether technical, registration-related, payment-related, or any feature of your digital product. By delivering rapid responses and precise solutions, we guarantee customer satisfaction and loyalty.",
+        "whoFor": [
+          "Companies aiming to deliver exceptional user support",
+          "E-commerce stores needing fast resolution of customer issues",
+          "Digital apps relying on continuous user engagement"
+        ],
+        "benefits": [
+          "Quick and effective problem resolution for end users",
+          "Increase customer satisfaction and brand loyalty",
+          "Reduce negative complaints and protect digital reputation",
+          "Multi-channel support available (chat, email, phone)"
+        ],
+        "features": [
+          {
+            "title": "Multi-channel Support",
+            "description": "Respond to user inquiries via live chat, email, and phone."
+          },
+          {
+            "title": "Rapid Issue Resolution",
+            "description": "Support team trained to handle common and technical issues efficiently."
+          },
+          {
+            "title": "Knowledge Base & Documentation",
+            "description": "Provide ready content that helps users self-solve issues where possible."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "< 1h", "label": "Average response time to users" },
+          { "value": "95%", "label": "User satisfaction rate with support" },
+          { "value": "30%", "label": "Reduction in recurring complaints" }
+        ],
+        "useCases": [
+          "E-commerce store requiring immediate support for payment or order issues",
+          "Service app providing continuous assistance to users",
+          "Educational or interactive site needing rapid response to user inquiries"
+        ],
+        "faq": [
+          {
+            "question": "What are the available support hours?",
+            "answer": "We can provide support during business hours or 24/7 based on agreement."
+          },
+          {
+            "question": "Can you handle all technical user issues?",
+            "answer": "Yes, our team can resolve most common issues, escalating complex cases to technical experts as needed."
+          },
+          {
+            "question": "Do you respond through all available channels?",
+            "answer": "Yes, full support via live chat, email, and phone is provided."
+          }
+        ],
+        "nextSteps": [
+          "Define support hours and service level",
+          "Set up ticketing system and communication channels",
+          "Train support team on the product and common issues",
+          "Start responding to users and analyzing recurring problems",
+          "Review performance and continuously improve support experience"
+        ],
+        "cta": "🛎 Deliver an exceptional support experience to your users — start improving customer satisfaction today."
+      },
+      "consulting": {
+        "overview": "Leverage our technical expertise to make smart strategic decisions, reduce risks, and maximize ROI on your digital investments.",
+        "description": "In a fast-changing digital world, the right technical decisions can mean the difference between success and failure. We provide specialized technical consulting to help you choose optimal solutions, with in-depth analysis of your digital needs and a custom strategic plan. Our team guides you step by step during implementation to ensure successful digital transformation and maximum ROI.",
+        "whoFor": [
+          "Companies planning digital transformation or digital project development",
+          "Startups evaluating technical feasibility before product launch",
+          "Organizations restructuring their technology strategy for higher efficiency"
+        ],
+        "benefits": [
+          "Clear digital plans and strategies to achieve goals efficiently",
+          "Tailored technical recommendations saving time, money, and reducing risk",
+          "Hands-on support during implementation for tangible results",
+          "Empower internal teams through workshops and professional training"
+        ],
+        "features": [
+          {
+            "title": "Tech Roadmaps",
+            "description": "Comprehensive step-by-step digital transformation plans tailored to your business needs."
+          },
+          {
+            "title": "Workshops & Training",
+            "description": "Hands-on sessions to develop and empower internal teams for efficient digital solution execution."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "20%", "label": "Cost savings through optimized technical choices" },
+          { "value": "3x", "label": "Faster decision-making with clear roadmaps" },
+          { "value": "80%", "label": "Clients achieving ROI within the first year" }
+        ],
+        "useCases": [
+          "Companies planning full or partial digital transformation",
+          "Startups testing digital product feasibility",
+          "Organizations restructuring technology strategies to improve efficiency"
+        ],
+        "faq": [
+          {
+            "question": "Do you provide advice only or also support implementation?",
+            "answer": "We don’t just provide advice — we accompany you during implementation to ensure practical and effective results."
+          },
+          {
+            "question": "Can you train our internal team?",
+            "answer": "Yes, we offer workshops and practical training sessions onsite to develop team skills."
+          }
+        ],
+        "nextSteps": [
+          "Initial consultation to understand your needs and goals",
+          "Assess current systems and technical processes",
+          "Develop a digital strategy and actionable roadmap",
+          "Support implementation and follow-up to ensure digital transformation success"
+        ],
+        "cta": "💡 Make smarter technical decisions today. Contact us to start your journey toward successful digital transformation."
+      },
+      "cloud-hosting": {
+        "overview": "Enjoy reliable performance, advanced security, and scalable cloud infrastructure to confidently support your digital growth.",
+        "description": "We provide advanced cloud hosting solutions offering high performance and strong protection for your digital projects. Services include server and database management, automated backups, and continuous monitoring to ensure stability and prevent downtime. With our cloud hosting, you can scale easily as your business grows, while enjoying peace of mind in managing your operations.",
+        "whoFor": [
+          "Growing businesses needing flexible, scalable servers",
+          "Startups managing SaaS platforms",
+          "Large organizations with high-traffic, resource-intensive applications"
+        ],
+        "benefits": [
+          "High performance with secure, stable infrastructure",
+          "Easy scalability with increasing traffic or data",
+          "Comprehensive server and database management without complexity",
+          "Automated backups and quick recovery when needed"
+        ],
+        "features": [
+          {
+            "title": "Scalable Infrastructure",
+            "description": "Handle traffic and data growth without downtime or performance loss."
+          },
+          {
+            "title": "Security & Continuous Management",
+            "description": "Implement firewalls, SSL certificates, and regular updates to protect your data."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "50+", "label": "Global and local payment gateways supported" },
+          { "value": "99.99%", "label": "Guaranteed platform security and uptime" },
+          { "value": "40%", "label": "Increase in successful payment transactions on our platforms" }
+        ],
+        "useCases": [
+          "Growing businesses needing flexible and scalable servers",
+          "Startups launching SaaS platforms",
+          "High-traffic organizations requiring stable applications"
+        ],
+        "faq": [
+          {
+            "question": "Is my data secure?",
+            "answer": "Yes, we implement strict security measures and regular backups to protect your data."
+          },
+          {
+            "question": "Can resources be scaled later?",
+            "answer": "Absolutely, resources can be increased easily as traffic or data volume grows."
+          }
+        ],
+        "nextSteps": [
+          "Assess your hosting requirements",
+          "Set up customized cloud infrastructure",
+          "Deploy and optimize for peak performance",
+          "Continuous monitoring and scaling as needed"
+        ],
+        "cta": "☁️ Host your business confidently with a secure and flexible cloud solution. Contact us today."
+      },
+      "payment-integration": {
+        "overview": "Enable seamless, secure transactions for your customers with our integration solutions for global and local payment gateways, making payments easier, faster, and safer.",
+        "description": "Our platform allows you to easily connect your store or app to multiple payment gateways such as PayPal, Stripe, local banks, and support for various currencies. We ensure smooth, fast, and secure payments according to PCI-DSS standards, along with accurate financial reporting to track performance and make informed decisions. Flexible solutions cater to all platforms, from e-commerce stores to multi-vendor SaaS platforms.",
+        "whoFor": [
+          "E-commerce websites offering global payments",
+          "Subscription-based SaaS platforms",
+          "Marketplaces requiring multi-vendor payments"
+        ],
+        "benefits": [
+          "Smooth, fast checkout experience for users",
+          "Flexible support for multiple gateways and currencies",
+          "Customer data protection and full PCI-DSS compliance",
+          "Transparent and easy-to-analyze financial reports",
+          "Rapid integration and ongoing technical support"
+        ],
+        "features": [
+          {
+            "title": "Multiple Gateway Support",
+            "description": "Full integration with PayPal, Stripe, Visa/Mastercard, and local banks."
+          },
+          {
+            "title": "Secure Processing",
+            "description": "Protect customer data using advanced security protocols and PCI compliance."
+          },
+          {
+            "title": "Reporting & Monitoring",
+            "description": "User-friendly financial dashboards to track transactions and performance."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "50+", "label": "Global and local payment gateways supported" },
+          { "value": "99.99%", "label": "Transaction security" },
+          { "value": "40%", "label": "Increase in completed payments" }
+        ],
+        "useCases": [
+          "E-commerce store offering global seamless payments",
+          "SaaS platform with monthly or annual subscriptions",
+          "Multi-vendor marketplace needing secure, transparent transactions"
+        ],
+        "faq": [
+          {
+            "question": "Which payment gateways do you support?",
+            "answer": "We support PayPal, Stripe, Visa/Mastercard, and local banks for comprehensive coverage."
+          },
+          {
+            "question": "Is integration PCI-compliant?",
+            "answer": "Yes, all integrations follow PCI-DSS standards for customer data security."
+          },
+          {
+            "question": "How long does integration typically take?",
+            "answer": "A single gateway can be integrated within a few days, depending on platform and customization needs."
+          }
+        ],
+        "nextSteps": [
+          "Assess platform payment needs",
+          "Plan integration with required gateways",
+          "Test and ensure data security compliance",
+          "Launch secure transactions with continuous monitoring"
+        ],
+        "cta": "💳 Simplify payments for your customers securely and quickly. Let us integrate the perfect solution for your platform today!"
+      },
+      "branding": {
+    "overview": "We design impactful visual identities with logos, brand guidelines, and digital assets that align with your audience and goals.",
+    "description": "We help you build a complete visual identity that leaves a strong impression on your customers. From creating a professional logo to developing a full brand guideline, we ensure consistency across all channels and platforms. This service gives your brand a distinctive personality and strengthens audience trust.",
+    "whoFor": [
+      "Startups building their first identity",
+      "Businesses rebranding to reach new markets",
+      "Organizations unifying brand usage across teams"
+    ],
+    "benefits": [
+      "Consistent identity across all platforms",
+      "Unforgettable visuals tailored to your audience",
+      "Detailed brand guidelines for proper application",
+      "Increased trust and brand recognition"
+    ],
+    "features": [
+      {
+        "title": "Logo & Identity Design",
+        "description": "Creating a visual identity that reflects your values and vision."
+      },
+      {
+        "title": "Brand Guidelines",
+        "description": "Ensuring consistent use of colors, typography, and digital assets."
+      }
+    ],
+    "keyNumbers": [
+      { "value": "200+", "label": "Brands designed" },
+      { "value": "95%", "label": "Client satisfaction with branding" },
+      { "value": "30%", "label": "Increase in brand recognition after redesign" }
+    ],
+    "useCases": [
+      "Startups creating a new visual identity",
+      "Businesses redesigning their identity to reach new markets",
+      "Organizations unifying brand application across departments"
+    ],
+    "faq": [
+      {
+        "question": "Do you offer logo design only?",
+        "answer": "No, we deliver full identity systems including logo, colors, typography, and digital assets."
+      },
+      {
+        "question": "Can you update an old brand?",
+        "answer": "Yes, we modernize existing brands while preserving the organization’s identity."
+      }
+    ],
+    "nextSteps": [
+      "Discover brand goals and understand your vision",
+      "Develop visual concepts and multiple options",
+      "Design the complete identity and usage guidelines",
+      "Deliver all assets and practical applications"
+    ],
+    "cta": "🎨 Build a distinctive brand. Start your visual identity journey today."
+      },
+      "maintenance-continuous-improvement": {
+        "overview": "We provide maintenance and continuous improvement services that ensure your digital products remain stable and perform optimally — keeping you always ahead.",
+        "description": "We believe that launch day is not the end, but the beginning. We offer comprehensive maintenance for your websites and apps, including performance monitoring, bug fixing, technology updates, and ongoing UX improvements. Our goal is to keep your digital solutions stable and evolving with market and user needs.",
+        "whoFor": [
+          "Companies that have launched digital projects and need ongoing technical support",
+          "Organizations aiming to regularly improve performance and user experience",
+          "E-commerce businesses requiring maintenance and monitoring to ensure sales stability"
+        ],
+        "benefits": [
+          "System stability and zero downtime",
+          "Improved performance and compatibility with modern technologies",
+          "Periodic data analysis to enhance user experience",
+          "Continuous development aligned with business goals and user feedback"
+        ],
+        "features": [
+          {
+            "title": "Proactive Technical Maintenance",
+            "description": "Monitoring systems and fixing issues before they impact users."
+          },
+          {
+            "title": "Regular Updates",
+            "description": "Applying the latest security and technology updates for optimal performance."
+          },
+          {
+            "title": "Continuous Improvements",
+            "description": "Analyzing system usage and enhancing features based on data and feedback."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "99.9%", "label": "System uptime after maintenance" },
+          { "value": "30%", "label": "Performance improvement after first optimization cycle" },
+          { "value": "24/7", "label": "Continuous monitoring and system readiness" }
+        ],
+        "useCases": [
+          "A website regularly updated and optimized after launch",
+          "A mobile app receiving quarterly UX and UI enhancements",
+          "An enterprise system monitored around the clock for maximum stability"
+        ],
+        "faq": [
+          {
+            "question": "Does the service include emergency technical support?",
+            "answer": "Yes, we provide 24/7 technical support to resolve urgent issues anytime."
+          },
+          {
+            "question": "Can we schedule monthly improvements?",
+            "answer": "Absolutely, we offer monthly or quarterly improvement plans depending on your project’s needs."
+          }
+        ],
+        "nextSteps": [
+          "Assess current product performance",
+          "Define the maintenance and continuous improvement plan",
+          "Apply technical enhancements and testing",
+          "Monitor and analyze performance regularly for best results"
+        ],
+        "cta": "🔧 Keep your website or app performing at its best. Contact us for a continuous maintenance and improvement plan."
+      },
+      "ui-ux-design": {
+        "overview": "We design stunning user experiences and modern interfaces that boost engagement and turn visitors into loyal customers.",
+        "description": "We combine creativity and analysis to design outstanding UI/UX experiences. From research and audience understanding to interactive interfaces reflecting your brand’s identity, we create digital experiences that inspire and deliver real results. Our goal is to craft enjoyable and profitable user journeys.",
+        "whoFor": [
+          "Companies building or redesigning their websites or apps",
+          "Platforms aiming to improve UX and increase conversions",
+          "Brands that value design aesthetics and usability clarity"
+        ],
+        "benefits": [
+          "Higher conversion and engagement rates",
+          "Tailored designs that express brand identity",
+          "Clear and seamless user journeys",
+          "Improved performance and reduced bounce rates"
+        ],
+        "features": [
+          {
+            "title": "User Research & Experience Analysis",
+            "description": "Understanding user needs and behaviors to design targeted experiences."
+          },
+          {
+            "title": "Interactive Interface Design",
+            "description": "Creating beautiful, easy-to-use designs compatible with all devices."
+          },
+          {
+            "title": "UX Prototypes & Testing",
+            "description": "Testing designs with real users to ensure the best outcomes before development."
+          }
+        ],
+        "keyNumbers": [
+          { "value": "+50%", "label": "Increase in engagement after UX improvements" },
+          { "value": "4.9⭐", "label": "Average client rating for design experiences" },
+          { "value": "30%", "label": "Improvement in conversion rate after redesign" }
+        ],
+        "useCases": [
+          "A service app redesigned to boost user engagement",
+          "An e-commerce website restructured for a smoother shopping experience",
+          "A SaaS platform designed for a clear and comfortable user journey"
+        ],
+        "faq": [
+          {
+            "question": "Does the service include user testing?",
+            "answer": "Yes, we create prototypes and conduct real user testing to enhance the experience."
+          },
+          {
+            "question": "Can you design both app and web interfaces?",
+            "answer": "Yes, we design for all platforms (web and mobile) with a consistent experience."
+          }
+        ],
+        "nextSteps": [
+          "Analyze audience and user needs",
+          "Plan the user journey and interface structure",
+          "Design engaging interactive interfaces",
+          "Test and refine before launch"
+        ],
+        "cta": "🎨 Create a user experience your customers will remember. Start designing your perfect interface today."
+      }
+    }
+  }
+}

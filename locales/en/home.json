@@ -1,0 +1,19 @@
+{
+  "home": {
+    "hero": {
+      "title": "Scripto for Building Digital Solutions",
+      "subtitle": "We build intelligent and innovative software solutions powered by AI for modern businesses — from websites and web apps to mobile applications (iOS, Android).",
+      "cta": "Get Started",
+      "bprojects": "View Our Projects"
+    },
+    "graph": {
+      "title": "Building the future with cutting-edge technologies",
+      "descriptions": {
+        "techStack": "We build your projects with the latest modern technologies",
+        "apiIntegration": "Seamlessly integrate your digital systems with expertise",
+        "ciCd": "Deliver projects faster and more reliably through",
+        "ai": "We leverage AI to enhance performance and drive innovation"
+      }
+    }
+  }
+}
