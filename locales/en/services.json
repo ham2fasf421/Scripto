@@ -1,0 +1,199 @@
+{
+  "services": {
+    "readMore": "Read More",
+    "title": "Our Services",
+    "description": "Explore our services tailored to your business",
+    "viewAll": "view all services",
+    "pageDescription": "We provide digital solutions to build and grow your projects efficiently and professionally.",
+    "featuresTitle": "Key Services",
+    "backToServices": "Back to Services",
+    "notFound": "Service not found",
+    "contactButton": "Contact Us",
+    "ctaText": "Let's discuss your service requirements and deliver an amazing experience together",
+    "ctaTitle": "Ready to Benefit from Our Service?",
+    "ctaButton": "Contact Us",
+    "relatedTitle": "Related Services",
+    "relatedSub": "Explore our other services that might be perfect for your project",
+
+    "modernization": {
+      "title": "Digital Modernization",
+      "overview": "We transform your outdated website or app into a modern and responsive experience",
+      "description": "We reinvent your website or application with a modern design and enhanced performance to ensure smooth user experience across all devices.",
+      "features": [
+        "Redesign old UI into modern interfaces",
+        "Improve performance and user experience",
+        "Cross-browser and cross-device compatibility",
+        "Refactor code for maintainability",
+        "Optimize loading speed and overall performance",
+        "Consistent user experience across all devices"
+      ]
+    },
+    "ai-services": {
+      "title": "Artificial Intelligence Services (AI)",
+      "overview": "We provide smart AI-powered solutions to enhance your business and automate processes.",
+      "description": "We help companies and entrepreneurs harness the power of AI and machine learning to create intelligent applications, generate insights, enhance customer experience, and make faster, more accurate decisions.",
+      "features": [
+        "Data analysis using machine learning techniques",
+        "Process automation and operational efficiency improvement",
+        "Smart recommendations and enhanced user experience",
+        "Intelligent and personalized content generation",
+        "Business forecasting and data-driven decision making",
+        "Seamless AI integration into existing applications"
+      ]
+    },
+    "software-development": {
+      "title": "Web Development",
+      "overview": "Custom software solutions tailored to your business needs",
+      "description": "We design and develop professional websites using the latest web technologies to deliver a complete user experience.",
+      "features": [
+        "End-to-end development from analysis to deployment",
+        "Use of modern web technologies",
+        "Clean, scalable code structure",
+        "Integration with databases and backend services",
+        "Enhanced user experience and attractive UI",
+        "SEO and overall performance optimization"
+      ]
+    },
+    "mobile-development": {
+      "title": "Mobile App Development",
+      "overview": "Native and cross-platform mobile applications",
+      "description": "We create high-performance mobile apps for iOS and Android with modern design and excellent user experience.",
+      "features": [
+        "Native and hybrid apps",
+        "iOS and Android support",
+        "Fast UI with high performance",
+        "Integration with push notifications and backend services",
+        "Seamless and modern user experience",
+        "Thorough testing across all devices"
+      ]
+    },
+    "tech-support": {
+      "title": "Technical Support",
+      "overview": "Continuous support and security updates for your digital projects",
+      "description": "We provide 24/7 support, regular security updates, issue resolution, and performance monitoring to ensure uninterrupted operations.",
+      "features": [
+        "24/7 technical support",
+        "Regular security updates",
+        "Bug fixing and fast response",
+        "Monitoring system and application performance",
+        "Regular backups and quick recovery",
+        "Periodic reports on project status"
+      ]
+    },
+    "consulting": {
+      "title": "Tech Consulting",
+      "overview": "Expert guidance in digital strategy and technology implementation",
+      "description": "We help you make the right technical decisions with expert advice, custom strategies, and hands-on support.",
+      "features": [
+        "In-depth technical analysis",
+        "Tailored digital strategies",
+        "Hands-on implementation support",
+        "Risk reduction strategies",
+        "Best tools and technology selection",
+        "Performance evaluation and continuous improvement"
+      ]
+    },
+    "seo": {
+      "title": "SEO Optimization",
+      "overview": "Improve your website visibility in search engines to increase traffic",
+      "description": "We boost your search rankings by optimizing performance, content, and page structure, driving more traffic and potential customers.",
+      "features": [
+        "Speed and performance optimization",
+        "Content and meta tag enhancement",
+        "SEO-ready site structure",
+        "Competitor and market analysis",
+        "Internal and external link optimization",
+        "Continuous updates with search engine changes"
+      ]
+    },
+    "cloud-hosting": {
+      "title": "Cloud Hosting",
+      "overview": "Reliable and secure cloud hosting for websites and applications",
+      "description": "We provide fast and secure cloud hosting with professional server and database management, plus continuous backups.",
+      "features": [
+        "Secure and fast cloud hosting",
+        "Server and database management",
+        "Automated backups",
+        "Protection against cyber attacks",
+        "Continuous performance and uptime monitoring",
+        "Scalable solutions according to project needs"
+      ]
+    },
+    "payment-integration": {
+      "title": "Payment Integration",
+      "overview": "Seamless integration with global and local payment systems",
+      "description": "We integrate secure and reliable payment gateways to support multiple currencies and provide a smooth payment experience for your customers.",
+      "features": [
+        "Integration with multiple payment gateways",
+        "Detailed financial reporting",
+        "Support for global/local currencies",
+        "Secure transactions and customer data protection",
+        "Smooth and reliable payment experience",
+        "Scalable for additional payment gateways"
+      ]
+    },
+    "branding": {
+      "title": "Brand Identity",
+      "overview": "Professional brand identity and digital design",
+      "description": "We create unique and consistent brand identities, from logos to full design guidelines, ensuring your brand stands out across all platforms.",
+      "features": [
+        "Professional logo design",
+        "Comprehensive brand guidelines",
+        "Consistent brand identity across platforms",
+        "Digital interface design",
+        "Creative visual content development",
+        "Innovative solutions to enhance brand recognition"
+      ]
+    },
+    "project-management": {
+      "title": "Project Management",
+      "overview": "Professional management of software projects from planning to delivery",
+      "description": "We manage your software projects efficiently, from planning and team coordination to on-time delivery with high quality.",
+      "features": [
+        "Efficient team coordination",
+        "Task tracking and progress updates",
+        "On-time project delivery",
+        "Risk analysis and management",
+        "Periodic project reports",
+        "Collaboration and communication tools"
+      ]
+    },
+  "maintenance-continuous-improvement": {
+    "title": "Maintenance & Continuous Improvement",
+    "overview": "Ongoing maintenance and development to ensure your digital products remain stable and perform at their best.",
+    "description": "We provide proactive technical maintenance for your websites and applications, including performance monitoring, issue resolution, and regular updates — ensuring system stability and continuous user experience improvement.",
+    "features": [
+      "System monitoring and fixing issues before they affect users",
+      "Applying regular security and technical updates",
+      "Data analysis to enhance performance and user experience",
+      "Feature development based on user feedback",
+      "99.9% system stability guarantee",
+      "24/7 monitoring and technical support"
+    ]
+  },
+
+  "ui-ux-design": {
+    "title": "UI/UX Design",
+    "overview": "We craft stunning user experiences and modern interfaces that boost engagement and reflect your brand identity.",
+    "description": "We design interfaces and user experiences that combine beauty and functionality — from research and audience understanding to interactive interface design and testing to ensure the best possible experience.",
+    "features": [
+      "User research and behavior analysis for better design decisions",
+      "Modern, user-friendly interface design for all devices",
+      "UX testing and prototyping to ensure efficiency before development",
+      "Enhanced engagement and conversion rates",
+      "Designs that clearly reflect and strengthen your brand identity"
+    ]
+  },
+
+
+    "aboutServices": {
+      "title": "Our Core Services",
+      "subtitle": "We specialize in delivering comprehensive digital solutions that drive business growth and innovation",
+      "badge": "Core Services",
+      "learnMore": "Learn More",
+      "needMoreTitle": "Need More Services?",
+      "needMoreDescription": "We offer a comprehensive range of digital services including technical support, consulting, SEO optimization, cloud hosting, payment integration, branding, and project management.",
+      "viewAllServices": "View All Services"
+    }
+  }
+}

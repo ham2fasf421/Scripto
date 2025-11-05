@@ -1,0 +1,96 @@
+{
+  "packages": {
+    "sectionBadge": "Launch Offers",
+    "sectionTitle": "Start Your Digital Journey with Confidence",
+    "sectionSubtitle": "Enjoy exclusive launch discounts for a limited time",
+    "sectionDescription": "Choose the plan that fits your project’s scale and goals. Get a custom design, strong performance, and SEO optimization from day one.",
+    "cta": "Explore Our All Offers",
+    "startCta": "Start your plan",
+    "discountLabel": "Limited Launch Discount",
+
+    "ctaStartNow": "Start Now",
+    "ctaConsultation": "Book a Free Consultation",
+    "ctaChoosePlan": "Start with this Plan",
+    "ctaNeedHelp": "Not sure? Contact us",
+    "waMessage": "Hello, I want to subscribe to the plan",
+
+
+
+      "features": [
+        "Custom design that reflects your brand identity",
+        "Responsive and user-centered experience across all devices",
+        "Basic or advanced SEO optimization based on your project needs",
+        "Free hosting and SSL certificate for security",
+        "Performance and speed optimization for a smooth experience",
+        "Goal-driven design aligned with your business objectives",
+        "Integration with analytics tools such as Google Analytics",
+        "Scalable structure ready for future growth and new features",
+        "Post-launch technical support by the Scripto team"
+      ],
+
+      "landing-page-pro": {
+        "title": "Landing Page Pro",
+        "forWho": "Perfect for businesses or startups that need a single, high-converting page to turn visitors into customers.",
+        "shortDesc": "A professional landing page designed to achieve your marketing goals with fast performance and effective SEO.",
+        "launchPrice": "$149",
+        "normalPrice": "$249",
+        "delivery": "2–3 days",
+        "extraFeatures": [
+          "High-conversion single-page design",
+          "User experience optimization for better engagement",
+          "Custom and easy-to-use contact form",
+          "Integration with social media accounts"
+        ]
+      },
+
+      "website-from-scratch": {
+        "title": "Website from Scratch",
+        "forWho": "Ideal for entrepreneurs starting from zero and looking to build a complete digital presence.",
+        "shortDesc": "A fully customized website built from scratch to reflect your brand identity and get you ready to launch online with confidence.",
+        "launchPrice": "$299",
+        "normalPrice": "$499",
+        "delivery": "5–7 days",
+        "extraFeatures": [
+          "Design of 3–5 main pages (Home, About, Services, Contact, etc.)",
+          "Contact form and Google Maps integration",
+          "Professional business email setup",
+          "Easily editable structure for future content updates"
+        ]
+      },
+
+      "website-modernization": {
+        "title": "Website Redesign / Modernization",
+        "forWho": "Perfect for businesses with existing websites that need a modern, high-performance redesign.",
+        "shortDesc": "Transform your old website into a sleek, modern interface that delivers a better user experience and reflects your brand’s evolution.",
+        "launchPrice": "$249",
+        "normalPrice": "$399",
+        "delivery": "5 days",
+        "extraFeatures": [
+          "Complete redesign of your existing website layout",
+          "User experience and visitor behavior analysis",
+          "Smooth migration of old content to the new design",
+          "Updated visuals and content matching your modern brand identity",
+          "One week of post-launch technical support"
+        ]
+      },
+
+      "multi-page-website": {
+        "title": "Multi-Page Website",
+        "forWho": "An excellent choice for businesses that need a comprehensive, multi-page website with advanced SEO setup.",
+        "shortDesc": "A complete website of 6–10 pages featuring a flexible admin dashboard, advanced SEO, and professional post-launch support.",
+        "launchPrice": "$499",
+        "normalPrice": "$799",
+        "delivery": "7–10 days",
+        "extraFeatures": [
+          "Design of 6–10 fully responsive and professional pages",
+          "Admin dashboard for easy content management",
+          "Advanced structure and professional page organization",
+          "One month of post-launch technical support",
+          "Short training session on managing the dashboard"
+        ]
+      },
+
+      "sectionFooter": "All projects are built according to Scripto’s standards of quality and professionalism — ensuring top performance and an exceptional digital experience."
+    
+  }
+}
